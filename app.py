@@ -85,7 +85,7 @@ st.subheader("Find Year wise")
 
 col5, col6 = st.columns(2)
 with col5:
-    col2, col3, col4, col1 = st.columns(4)
+    col2, col3, col4, col1,col0 = st.columns(5)
     with col2:
         if st.button(":red[1990-2000]", key="1990-2000",use_container_width=True):
             filtered_df = df[df["Release Year"].between(1990, 2000)]
@@ -98,6 +98,9 @@ with col5:
     with col1:
         if st.button(":red[2020-2023]", key="2020-2023",use_container_width=True):
             filtered_df = df[df["Release Year"].between(2020, 2023)]
+    with col0:
+        if st.button(":red[All]", key="All",use_container_width=True):
+            filtered_df = df
 
 
 # filtered_df = df[df["Release Year"] >= 2000]
